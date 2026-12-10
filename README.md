@@ -5,7 +5,7 @@
 - lambda_function.py – AWS Lambda example for webhook processing
 - sample-event.json – Sample webhook payload
 # Overview
-This project demonstrates a cloud-native event processing architecture that simulates how NICE CXone can communicate with downstream applications through AWS serverless services.
+This project demonstrates a cloud-native event processing architecture and integration pattern commonly used in cloud contact center environments.
 
 The solution receives webhook events, processes them through Amazon API Gateway and AWS Lambda, and places messages into Amazon SQS for asynchronous processing.
 
