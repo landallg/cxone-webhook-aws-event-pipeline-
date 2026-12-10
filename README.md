@@ -61,13 +61,11 @@ Cloud Troubleshooting
 Python Development
 Message Queuing
 Contact Center Integration Concepts
-Author
-Landall Gordon
+- Author - Landall Gordon
 
-AWS Certified Solutions Architect – Associate
+- AWS Certified Solutions Architect – Associate
 
-AWS Certified Cloud Practitioner
-
-NICE Certified Application Professional (NCAP)
+- AWS Certified Cloud Practitioner
+- NICE Certified Application Professional (NCAP)
 
 This project was developed as a personal learning and portfolio exercise demonstrating cloud-based integration patterns commonly used in modern contact center environments.
