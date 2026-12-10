@@ -1,0 +1,14 @@
+Webhook Event
+      |
+      V
+Amazon API Gateway
+      |
+      V
+AWS Lambda
+      |
+      V
+Amazon SQS
+      |
+      V
+Future Consumers
+(Database, CRM, Analytics, Reporting)
