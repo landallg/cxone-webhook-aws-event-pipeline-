@@ -1,4 +1,9 @@
 # CXone Webhook AWS Event Processing Pipeline
+# Repository Contents
+- README.md – Project overview and documentation
+ - architecture.txt – Event flow architecture
+- lambda_function.py – AWS Lambda example for webhook processing
+- sample-event.json – Sample webhook payload
 # Overview
 This project demonstrates a cloud-native event processing architecture that simulates how NICE CXone can communicate with downstream applications through AWS serverless services.
 
