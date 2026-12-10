@@ -1,10 +1,10 @@
 # CXone Webhook AWS Event Processing Pipeline
-Overview
+# Overview
 This project demonstrates a cloud-native event processing architecture that simulates how NICE CXone can communicate with downstream applications through AWS serverless services.
 
 The solution receives webhook events, processes them through Amazon API Gateway and AWS Lambda, and places messages into Amazon SQS for asynchronous processing.
 
-Architecture
+# Architecture
 Webhook Event
       |
       V
@@ -19,13 +19,13 @@ Amazon SQS
       V
 Future Consumers
 (Database, CRM, Analytics, Reporting)
-Technologies Used
-Contact Center Concepts
-NICE CXone integration concepts
-Webhooks
-Event notifications
-Contact center integrations
-Event-driven communications
+# Technologies Used
+# Contact Center Concepts
+-NICE CXone integration concepts
+-Webhooks
+-Event notifications
+-Contact center integrations
+-Event-driven communications
 AWS Services
 Amazon API Gateway
 AWS Lambda
