@@ -1,4 +1,4 @@
-#CXone Webhook AWS Event Processing Pipeline
+CXone Webhook AWS Event Processing Pipeline
 Overview
 This project demonstrates a cloud-native event processing architecture that simulates how NICE CXone can communicate with downstream applications through AWS serverless services.
 
